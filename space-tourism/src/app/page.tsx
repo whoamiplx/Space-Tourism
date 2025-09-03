@@ -1,13 +1,15 @@
 "use client";
 
-import Background from "@/components/Background";
-import MotionDiv from "@/components/MotionDiv";
+import Background from "@/components/background";
+import MotionDiv from "@/components/motionDiv";
 import { motion } from "framer-motion";
 import mobile from "@/assets/home/background-home-mobile.jpg";
 import tablet from "@/assets/home/background-home-tablet.jpg";
 import desktop from "@/assets/home/background-home-desktop.jpg";
 import { SCALE_UP, SLIDE_LEFT } from "@/lib/data";
 import { useRouter } from "next/navigation";
+
+
 
 export default function Home() {
   const router = useRouter();
